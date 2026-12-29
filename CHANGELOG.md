@@ -146,7 +146,7 @@ Set to `false` if your app uses the `TwillNavigation` builder and register the n
 
 ## v2.0.0 — Twill 3 + Laravel 11 - 2026-03-19
 
-> **Twill 2 / Laravel 10 users:** stay on the [`v1.x`](https://github.com/brunoscode/twill-translation-handler/tree/v1.x) releases.
+> **Twill 2 / Laravel 10 users:** stay on the [`v1.x`](https://github.com/BrunosCode/TwillTranslationHandler/releases/tag/v1.0) releases.
 
 ### Breaking changes
 
