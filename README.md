@@ -261,17 +261,17 @@ A typical deploy script:
 php artisan migrate
 
 # Add new keys and locales from PHP files to the DB, without overwriting existing DB values
-php artisan translation-handler:sync php db
+php artisan translation-handler:sync php_file db
 
 # Overwrite PHP files with the authoritative DB values
-php artisan translation-handler:sync db php --force
+php artisan translation-handler:sync db php_file --force
 ```
 
 The first command (without `--force`) inserts only keys and locale entries that do not yet exist in the DB — existing values are left untouched. The second command rewrites the PHP files so they always reflect the DB state.
 
 > **First deploy / fresh environment:** if the DB is empty, seed it from the PHP files:
 > ```bash
-> php artisan translation-handler:sync php db --force
+> php artisan translation-handler:sync php_file db --force
 > ```
 
 ## Syncing translations from production
@@ -283,7 +283,7 @@ When content editors have updated translations directly in production or staging
 2. **Copy the file** into your project (e.g. `storage/lang/translations.csv`) and import it to regenerate the PHP files:
 
 ```bash
-php artisan translation-handler:sync csv php --force
+php artisan translation-handler:sync csv_file php_file --force
 ```
 
 3. **Commit the updated PHP files** and push:

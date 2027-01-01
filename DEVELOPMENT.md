@@ -104,23 +104,23 @@ php vendor/bin/testbench db:seed --class="Workbench\\Database\\Seeders\\Database
 
 ```bash
 # Import translations from PHP files into the DB
-php vendor/bin/testbench translation-handler:import --from=php --to=db
+php vendor/bin/testbench translation-handler:import --from=php_file --to=db
 
 # Import with force (overwrites existing DB values)
-php vendor/bin/testbench translation-handler:import --from=php --to=db --force
+php vendor/bin/testbench translation-handler:import --from=php_file --to=db --force
 
 # Export DB translations to PHP files
-php vendor/bin/testbench translation-handler:export --from=db --to=php
+php vendor/bin/testbench translation-handler:export --from=db --to=php_file
 
 # Import from CSV into DB and PHP files
-php vendor/bin/testbench translation-handler:import --from=csv --to=db
-php vendor/bin/testbench translation-handler:export --from=db --to=php
+php vendor/bin/testbench translation-handler:import --from=csv_file --to=db
+php vendor/bin/testbench translation-handler:export --from=db --to=php_file
 
 # Get a single translation
-php vendor/bin/testbench translation-handler:get --from=db test.key en
+php vendor/bin/testbench translation-handler:get db test.key en
 
 # Set a single translation
-php vendor/bin/testbench translation-handler:set --to=db test.key en "value"
+php vendor/bin/testbench translation-handler:set db test.key en "value"
 ```
 
 ## Project structure
